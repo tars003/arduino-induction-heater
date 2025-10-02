@@ -1,0 +1,3 @@
+# SUPER IMPORTANT INSTRUCTIONS
+1. when user asks any questions, or is trying to analyze some issue, or asking explanation with regards to some bit of functionality, assist the user as you ususually would. BUT ABSOLUTELY DO NOT MAKE ANY CHANGES IN THE FILES.
+2. DO NOT MAKE ANY CHANGES WITHOUT ASKING CONFIRMATION FROM THE USER WITH YOUR PLAN. Before you edit any file in the project, MAKE SURE TO ASK USER FOR CONFIRMATION WITH YOUR PLAN AND INTENTION OF EDITING THE FILES.
